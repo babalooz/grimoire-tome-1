@@ -1,6 +1,4 @@
 day,creatorContentType,views,engagedViews,estimatedMinutesWatched,subscribersGained,averageViewPercentage
-2026-10-28,creatorContentTypeUnspecified,0,0,0,1,0
-2026-10-28,shorts,782,355,199,0,47.05
 2026-10-29,shorts,2918,1275,768,6,49.48
 2026-10-29,videoOnDemand,1,0,0,0,0
 2026-10-30,shorts,540,235,117,4,41
@@ -33,5 +31,6 @@ day,creatorContentType,views,engagedViews,estimatedMinutesWatched,subscribersGai
 2026-11-18,shorts,32,0,0,0,0
 2026-11-19,shorts,2,0,0,0,0
 2026-11-20,shorts,10,4,3,0,54.1
-2026-11-21,shorts,6,3,0,0,14.69
+2026-11-21,shorts,4,3,0,0,14.69
 2026-11-22,shorts,5,1,1,0,106.08999999999999
+2026-11-23,shorts,2,1,0,0,0.26
