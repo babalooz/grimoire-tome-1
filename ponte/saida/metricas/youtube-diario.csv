@@ -1,12 +1,4 @@
 day,creatorContentType,views,engagedViews,estimatedMinutesWatched,subscribersGained,averageViewPercentage
-2026-11-03,shorts,47,14,3,0,18.79
-2026-11-03,videoOnDemand,1,1,2,0,94.85
-2026-11-04,shorts,336,182,116,1,54.79999999999999
-2026-11-04,videoOnDemand,1,1,0,0,4.28
-2026-11-05,shorts,924,465,194,1,32.2
-2026-11-06,shorts,6,2,0,0,29.719999999999995
-2026-11-07,shorts,724,246,112,1,31.46
-2026-11-07,videoOnDemand,1,0,0,0,0
 2026-11-08,shorts,1530,939,477,3,32.14
 2026-11-08,videoOnDemand,1,0,0,0,0
 2026-11-09,shorts,18,6,1,0,16.28
@@ -33,3 +25,7 @@ day,creatorContentType,views,engagedViews,estimatedMinutesWatched,subscribersGai
 2026-11-27,shorts,3,1,0,0,54.53
 2026-11-27,videoOnDemand,1,1,0,0,10.69
 2026-11-28,shorts,7,1,0,0,56.25
+2026-11-29,shorts,1,1,0,0,0
+2026-11-30,shorts,3,2,0,0,19.62
+2026-12-01,shorts,3,1,0,0,17.03
+2026-12-02,shorts,4,2,1,0,60.150000000000006
